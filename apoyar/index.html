@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apoyá a Pedilo Puej</title>
+  <meta name="description" content="Si te sirve Pedilo Puej, podés apoyar su desarrollo con una donación por QR. Es voluntaria y no cambia nada en la app.">
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="/assets/styles.css?v=3">
+  <style>
+    .qr-card { max-width: 22rem; margin: 1.5rem auto 0; text-align: center; }
+    .qr-card img { width: 100%; border-radius: 16px; background: #fff; padding: 0.75rem; }
+    .qr-actions { display: grid; gap: 0.6rem; margin-top: 1.1rem; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem;
+      padding: 0.9rem 1.25rem; border-radius: 16px; font-weight: 800; font-size: 1rem;
+      text-decoration: none; background: var(--green); color: #fff;
+      transition: transform 0.2s var(--ease);
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .qr-hint { margin: 0.6rem 0 0; color: var(--muted); font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <nav class="nav">
+        <a class="brand" href="/"><img src="/assets/logo.png" alt="" width="40" height="40">Pedilo Puej</a>
+        <div class="nav-links">
+          <a href="/">Inicio</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="doc">
+      <h1>Apoyá a Pedilo Puej</h1>
+      <p class="meta">Hecha en Trinidad, Beni, por Victor Cruz Zelada y Luis Felipe Suarez</p>
+
+      <p class="lead">Pedilo Puej la hacemos y la mantenemos nosotros. Si te sirve y querés ayudar a que siga creciendo, podés mandar una donación por QR, con el monto que quieras.</p>
+
+      <div class="card qr-card">
+        <!-- Se ve solo el código; "Descargar QR" baja la imagen completa del
+             banco (con el nombre, la cuenta y el motivo). -->
+        <img src="/assets/qr-apoyar-codigo.png" alt="Código QR del BCP para donar a Pedilo Puej" width="630" height="620">
+        <div class="qr-actions">
+          <a class="btn" href="/assets/qr-apoyar.png" download="qr-apoyar-pedilo-puej.png">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+            Descargar QR
+          </a>
+        </div>
+        <p class="qr-hint">En iPhone, si se abre la imagen, mantenela apretada y elegí "Guardar en Fotos".</p>
+      </div>
+
+      <h2>Cómo donar</h2>
+      <ol class="steps">
+        <li>Tocá <strong>Descargar QR</strong>: se guarda en tu galería.</li>
+        <li>Abrí la app de tu banco y buscá <strong>"Pagar con QR"</strong> o <strong>"Escanear desde la galería"</strong>.</li>
+        <li>Elegí la imagen del QR, poné el monto que quieras y confirmá.</li>
+      </ol>
+      <p>Si estás en una computadora, podés escanear el QR de la pantalla directamente con la app de tu banco.</p>
+
+      <div class="note">
+        <p>Es una donación voluntaria: no te da beneficios en la app ni cambia tus pedidos. Pedilo Puej se usa igual, dones o no.</p>
+      </div>
+
+      <h2>¿Dudas?</h2>
+      <p>Escribinos a <a href="mailto:soporte@pedilopuej.com">soporte@pedilopuej.com</a> o por <a href="https://wa.me/59169944803">WhatsApp</a>. ¡Gracias por el apoyo!</p>
+    </article>
+  </main>
+
+  <footer class="wrap">
+    <div class="links">
+      <a href="/">Inicio</a>
+      <a href="/privacidad/">Política de privacidad</a>
+      <a href="/terminos/">Términos de uso</a>
+    </div>
+    <div>Pedilo Puej · Trinidad, Beni, Bolivia · <a href="mailto:soporte@pedilopuej.com">soporte@pedilopuej.com</a></div>
+    <div class="footer-social">
+      <a href="https://www.instagram.com/pedilo.puej/" target="_blank" rel="noopener" aria-label="Instagram de Pedilo Puej"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.tiktok.com/@pedilo.puej" target="_blank" rel="noopener" aria-label="TikTok de Pedilo Puej"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.030-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.130 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>
